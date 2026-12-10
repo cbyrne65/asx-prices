@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:31:48+00:00",
+ "generatedAt": "2026-12-10T23:19:51+00:00",
  "source": "Yahoo Finance chart API (end-of-day closes, unofficial)",
  "items": [
   {
@@ -11,20 +11,12 @@
    "lastDate": "2026-12-09",
    "prevClose": 9135.7998,
    "dayChangePct": -0.56,
-   "oneYearChangePct": 5.81,
-   "oneYearFrom": "2025-12-09",
+   "oneYearChangePct": 5.73,
+   "oneYearFrom": "2025-12-11",
    "high52w": 9271.5996,
    "low52w": 8365.9004,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-09",
-     "close": 8585.9004
-    },
-    {
-     "date": "2025-12-10",
-     "close": 8579.4004
-    },
     {
      "date": "2025-12-11",
      "close": 8592.0
@@ -1045,20 +1037,16 @@
    "code": "SPX",
    "name": "S&P 500 (US)",
    "group": "market",
-   "lastClose": 7258.0698,
-   "lastDate": "2026-12-09",
-   "prevClose": 7257.0801,
-   "dayChangePct": 0.01,
-   "oneYearChangePct": 5.39,
-   "oneYearFrom": "2025-12-10",
+   "lastClose": 7046.5698,
+   "lastDate": "2026-12-10",
+   "prevClose": 7258.0698,
+   "dayChangePct": -2.91,
+   "oneYearChangePct": 2.11,
+   "oneYearFrom": "2025-12-11",
    "high52w": 7818.9302,
    "low52w": 6343.7202,
    "currency": "USD",
    "history": [
-    {
-     "date": "2025-12-10",
-     "close": 6886.6802
-    },
     {
      "date": "2025-12-11",
      "close": 6901.0
@@ -2058,6 +2046,10 @@
     {
      "date": "2026-12-09",
      "close": 7258.0698
+    },
+    {
+     "date": "2026-12-10",
+     "close": 7046.5698
     }
    ],
    "ok": true
@@ -2067,20 +2059,16 @@
    "code": "AUDUSD",
    "name": "AUD/USD",
    "group": "market",
-   "lastClose": 0.6601,
-   "lastDate": "2026-12-09",
-   "prevClose": 0.658,
-   "dayChangePct": 0.32,
-   "oneYearChangePct": -0.39,
-   "oneYearFrom": "2025-12-09",
+   "lastClose": 0.6503,
+   "lastDate": "2026-12-10",
+   "prevClose": 0.6577,
+   "dayChangePct": -1.13,
+   "oneYearChangePct": -2.08,
+   "oneYearFrom": "2025-12-10",
    "high52w": 0.7255,
-   "low52w": 0.658,
+   "low52w": 0.6503,
    "currency": "USD",
    "history": [
-    {
-     "date": "2025-12-09",
-     "close": 0.6627
-    },
     {
      "date": "2025-12-10",
      "close": 0.6641
@@ -3115,7 +3103,11 @@
     },
     {
      "date": "2026-12-09",
-     "close": 0.6601
+     "close": 0.6577
+    },
+    {
+     "date": "2026-12-10",
+     "close": 0.6503
     }
    ],
    "ok": true
@@ -3130,20 +3122,12 @@
    "lastDate": "2026-12-09",
    "prevClose": 36.69,
    "dayChangePct": -0.6,
-   "oneYearChangePct": 5.65,
-   "oneYearFrom": "2025-12-09",
+   "oneYearChangePct": 5.56,
+   "oneYearFrom": "2025-12-11",
    "high52w": 37.11,
    "low52w": 33.9,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-09",
-     "close": 34.52
-    },
-    {
-     "date": "2025-12-10",
-     "close": 34.5
-    },
     {
      "date": "2025-12-11",
      "close": 34.55
@@ -4169,20 +4153,12 @@
    "lastDate": "2026-12-09",
    "prevClose": 42.58,
    "dayChangePct": -0.68,
-   "oneYearChangePct": 6.52,
-   "oneYearFrom": "2025-12-09",
+   "oneYearChangePct": 6.42,
+   "oneYearFrom": "2025-12-11",
    "high52w": 42.72,
    "low52w": 37.34,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-09",
-     "close": 39.7
-    },
-    {
-     "date": "2025-12-10",
-     "close": 39.7
-    },
     {
      "date": "2025-12-11",
      "close": 39.74
@@ -5208,20 +5184,12 @@
    "lastDate": "2026-12-09",
    "prevClose": 153.07,
    "dayChangePct": -0.54,
-   "oneYearChangePct": 6.05,
-   "oneYearFrom": "2025-12-09",
+   "oneYearChangePct": 5.88,
+   "oneYearFrom": "2025-12-11",
    "high52w": 154.52,
    "low52w": 140.9,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-09",
-     "close": 143.56
-    },
-    {
-     "date": "2025-12-10",
-     "close": 143.6
-    },
     {
      "date": "2025-12-11",
      "close": 143.8
@@ -6247,20 +6215,12 @@
    "lastDate": "2026-12-09",
    "prevClose": 164.75,
    "dayChangePct": -0.88,
-   "oneYearChangePct": 6.43,
-   "oneYearFrom": "2025-12-09",
+   "oneYearChangePct": 6.59,
+   "oneYearFrom": "2025-12-11",
    "high52w": 166.05,
    "low52w": 139.46,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-09",
-     "close": 153.44
-    },
-    {
-     "date": "2025-12-10",
-     "close": 153.26
-    },
     {
      "date": "2025-12-11",
      "close": 153.2
@@ -7286,20 +7246,12 @@
    "lastDate": "2026-12-09",
    "prevClose": 87.36,
    "dayChangePct": -0.82,
-   "oneYearChangePct": 6.66,
-   "oneYearFrom": "2025-12-09",
+   "oneYearChangePct": 6.74,
+   "oneYearFrom": "2025-12-11",
    "high52w": 88.18,
    "low52w": 73.76,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-09",
-     "close": 81.23
-    },
-    {
-     "date": "2025-12-10",
-     "close": 81.15
-    },
     {
      "date": "2025-12-11",
      "close": 81.17
