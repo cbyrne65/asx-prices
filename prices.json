@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T02:27:36+00:00",
+ "generatedAt": "2026-12-16T02:31:44+00:00",
  "source": "Yahoo Finance chart API (end-of-day closes, unofficial)",
  "items": [
   {
@@ -7,20 +7,16 @@
    "code": "ASX200",
    "name": "S&P/ASX 200",
    "group": "market",
-   "lastClose": 8836.2002,
-   "lastDate": "2026-12-15",
-   "prevClose": 8874.7998,
-   "dayChangePct": -0.43,
-   "oneYearChangePct": 2.33,
-   "oneYearFrom": "2025-12-15",
+   "lastClose": 8693.0,
+   "lastDate": "2026-12-16",
+   "prevClose": 8865.7002,
+   "dayChangePct": -1.95,
+   "oneYearChangePct": 1.09,
+   "oneYearFrom": "2025-12-16",
    "high52w": 9271.5996,
    "low52w": 8365.9004,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-15",
-     "close": 8635.0
-    },
     {
      "date": "2025-12-16",
      "close": 8598.9004
@@ -1030,8 +1026,12 @@
      "close": 8874.7998
     },
     {
-     "date": "2026-12-15",
-     "close": 8836.2002
+     "date": "2026-12-14",
+     "close": 8865.7002
+    },
+    {
+     "date": "2026-12-16",
+     "close": 8693.0
     }
    ],
    "ok": true
@@ -1041,20 +1041,16 @@
    "code": "SPX",
    "name": "S&P 500 (US)",
    "group": "market",
-   "lastClose": 6984.5801,
-   "lastDate": "2026-12-14",
-   "prevClose": 7066.1699,
-   "dayChangePct": -1.15,
-   "oneYearChangePct": 2.47,
-   "oneYearFrom": "2025-12-15",
+   "lastClose": 6893.46,
+   "lastDate": "2026-12-15",
+   "prevClose": 6984.5801,
+   "dayChangePct": -1.3,
+   "oneYearChangePct": 1.37,
+   "oneYearFrom": "2025-12-16",
    "high52w": 7818.9302,
    "low52w": 6343.7202,
    "currency": "USD",
    "history": [
-    {
-     "date": "2025-12-15",
-     "close": 6816.5098
-    },
     {
      "date": "2025-12-16",
      "close": 6800.2598
@@ -2054,6 +2050,10 @@
     {
      "date": "2026-12-14",
      "close": 6984.5801
+    },
+    {
+     "date": "2026-12-15",
+     "close": 6893.46
     }
    ],
    "ok": true
@@ -2063,20 +2063,16 @@
    "code": "AUDUSD",
    "name": "AUD/USD",
    "group": "market",
-   "lastClose": 0.6451,
-   "lastDate": "2026-12-15",
-   "prevClose": 0.6523,
-   "dayChangePct": -1.1,
-   "oneYearChangePct": -2.95,
-   "oneYearFrom": "2025-12-15",
+   "lastClose": 0.6423,
+   "lastDate": "2026-12-16",
+   "prevClose": 0.6454,
+   "dayChangePct": -0.48,
+   "oneYearChangePct": -3.3,
+   "oneYearFrom": "2025-12-16",
    "high52w": 0.7255,
-   "low52w": 0.6451,
+   "low52w": 0.6423,
    "currency": "USD",
    "history": [
-    {
-     "date": "2025-12-15",
-     "close": 0.6647
-    },
     {
      "date": "2025-12-16",
      "close": 0.6642
@@ -3111,7 +3107,11 @@
     },
     {
      "date": "2026-12-15",
-     "close": 0.6451
+     "close": 0.6454
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.6423
     }
    ],
    "ok": true
@@ -3122,20 +3122,16 @@
    "name": "iShares Core S&P/ASX 200",
    "group": "etf",
    "platform": "Pocket",
-   "lastClose": 35.5,
-   "lastDate": "2026-12-15",
-   "prevClose": 35.61,
-   "dayChangePct": -0.31,
-   "oneYearChangePct": 2.33,
-   "oneYearFrom": "2025-12-15",
+   "lastClose": 34.91,
+   "lastDate": "2026-12-16",
+   "prevClose": 35.51,
+   "dayChangePct": -1.69,
+   "oneYearChangePct": 0.93,
+   "oneYearFrom": "2025-12-16",
    "high52w": 37.11,
    "low52w": 33.9,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-15",
-     "close": 34.69
-    },
     {
      "date": "2025-12-16",
      "close": 34.59
@@ -4150,7 +4146,11 @@
     },
     {
      "date": "2026-12-15",
-     "close": 35.5
+     "close": 35.51
+    },
+    {
+     "date": "2026-12-16",
+     "close": 34.91
     }
    ],
    "ok": true
@@ -4161,20 +4161,16 @@
    "name": "Betashares Diversified All Growth",
    "group": "etf",
    "platform": "Pocket",
-   "lastClose": 41.56,
-   "lastDate": "2026-12-15",
-   "prevClose": 41.68,
-   "dayChangePct": -0.29,
-   "oneYearChangePct": 4.21,
-   "oneYearFrom": "2025-12-15",
+   "lastClose": 40.97,
+   "lastDate": "2026-12-16",
+   "prevClose": 41.7,
+   "dayChangePct": -1.75,
+   "oneYearChangePct": 2.68,
+   "oneYearFrom": "2025-12-16",
    "high52w": 42.72,
    "low52w": 37.34,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-15",
-     "close": 39.88
-    },
     {
      "date": "2025-12-16",
      "close": 39.9
@@ -5189,7 +5185,11 @@
     },
     {
      "date": "2026-12-15",
-     "close": 41.56
+     "close": 41.7
+    },
+    {
+     "date": "2026-12-16",
+     "close": 40.97
     }
    ],
    "ok": true
@@ -5200,20 +5200,16 @@
    "name": "Betashares Australia 200",
    "group": "etf",
    "platform": "CommSec",
-   "lastClose": 148.02,
-   "lastDate": "2026-12-15",
-   "prevClose": 148.53,
-   "dayChangePct": -0.34,
-   "oneYearChangePct": 2.4,
-   "oneYearFrom": "2025-12-15",
+   "lastClose": 145.51,
+   "lastDate": "2026-12-16",
+   "prevClose": 148.06,
+   "dayChangePct": -1.72,
+   "oneYearChangePct": 1.15,
+   "oneYearFrom": "2025-12-16",
    "high52w": 154.52,
    "low52w": 140.9,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-15",
-     "close": 144.55
-    },
     {
      "date": "2025-12-16",
      "close": 143.85
@@ -6228,7 +6224,11 @@
     },
     {
      "date": "2026-12-15",
-     "close": 148.02
+     "close": 148.06
+    },
+    {
+     "date": "2026-12-16",
+     "close": 145.51
     }
    ],
    "ok": true
@@ -6239,20 +6239,16 @@
    "name": "Vanguard MSCI Intl Shares",
    "group": "etf",
    "platform": "CommSec",
-   "lastClose": 161.76,
-   "lastDate": "2026-12-15",
-   "prevClose": 162.28,
-   "dayChangePct": -0.32,
-   "oneYearChangePct": 5.18,
-   "oneYearFrom": "2025-12-15",
+   "lastClose": 159.62,
+   "lastDate": "2026-12-16",
+   "prevClose": 162.5,
+   "dayChangePct": -1.77,
+   "oneYearChangePct": 4.42,
+   "oneYearFrom": "2025-12-16",
    "high52w": 166.05,
    "low52w": 139.46,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-15",
-     "close": 153.79
-    },
     {
      "date": "2025-12-16",
      "close": 152.86
@@ -7267,7 +7263,11 @@
     },
     {
      "date": "2026-12-15",
-     "close": 161.76
+     "close": 162.5
+    },
+    {
+     "date": "2026-12-16",
+     "close": 159.62
     }
    ],
    "ok": true
@@ -7278,20 +7278,16 @@
    "name": "Betashares Global Shares",
    "group": "etf",
    "platform": "CommSec",
-   "lastClose": 85.93,
-   "lastDate": "2026-12-15",
-   "prevClose": 86.18,
-   "dayChangePct": -0.29,
-   "oneYearChangePct": 5.41,
-   "oneYearFrom": "2025-12-15",
+   "lastClose": 84.8,
+   "lastDate": "2026-12-16",
+   "prevClose": 86.37,
+   "dayChangePct": -1.82,
+   "oneYearChangePct": 4.77,
+   "oneYearFrom": "2025-12-16",
    "high52w": 88.18,
    "low52w": 73.76,
    "currency": "AUD",
    "history": [
-    {
-     "date": "2025-12-15",
-     "close": 81.52
-    },
     {
      "date": "2025-12-16",
      "close": 80.94
@@ -8306,7 +8302,11 @@
     },
     {
      "date": "2026-12-15",
-     "close": 85.93
+     "close": 86.37
+    },
+    {
+     "date": "2026-12-16",
+     "close": 84.8
     }
    ],
    "ok": true
