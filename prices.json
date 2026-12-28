@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:10:42+00:00",
+ "generatedAt": "2026-12-28T17:06:16+00:00",
  "source": "Yahoo Finance chart API (end-of-day closes, unofficial)",
  "items": [
   {
@@ -1045,20 +1045,16 @@
    "code": "SPX",
    "name": "S&P 500 (US)",
    "group": "market",
-   "lastClose": 7430.9302,
-   "lastDate": "2026-12-24",
-   "prevClose": 7378.4399,
-   "dayChangePct": 0.71,
+   "lastClose": 7404.8301,
+   "lastDate": "2026-12-28",
+   "prevClose": 7430.9302,
+   "dayChangePct": -0.35,
    "oneYearChangePct": 7.23,
-   "oneYearFrom": "2025-12-26",
+   "oneYearFrom": "2025-12-29",
    "high52w": 7818.9302,
    "low52w": 6343.7202,
    "currency": "USD",
    "history": [
-    {
-     "date": "2025-12-26",
-     "close": 6929.9399
-    },
     {
      "date": "2025-12-29",
      "close": 6905.7402
@@ -2058,6 +2054,10 @@
     {
      "date": "2026-12-24",
      "close": 7430.9302
+    },
+    {
+     "date": "2026-12-28",
+     "close": 7404.8301
     }
    ],
    "ok": true
@@ -2067,20 +2067,16 @@
    "code": "AUDUSD",
    "name": "AUD/USD",
    "group": "market",
-   "lastClose": 0.6526,
-   "lastDate": "2026-12-25",
+   "lastClose": 0.6504,
+   "lastDate": "2026-12-28",
    "prevClose": 0.6503,
-   "dayChangePct": 0.35,
-   "oneYearChangePct": -2.68,
-   "oneYearFrom": "2025-12-26",
+   "dayChangePct": 0.02,
+   "oneYearChangePct": -3.13,
+   "oneYearFrom": "2025-12-29",
    "high52w": 0.7255,
    "low52w": 0.6392,
    "currency": "USD",
    "history": [
-    {
-     "date": "2025-12-26",
-     "close": 0.6706
-    },
     {
      "date": "2025-12-29",
      "close": 0.6714
@@ -3114,8 +3110,8 @@
      "close": 0.6503
     },
     {
-     "date": "2026-12-25",
-     "close": 0.6526
+     "date": "2026-12-28",
+     "close": 0.6504
     }
    ],
    "ok": true
@@ -4139,6 +4135,10 @@
     {
      "date": "2026-12-18",
      "close": 35.3
+    },
+    {
+     "date": "2026-12-21",
+     "close": 35.63
     },
     {
      "date": "2026-12-22",
@@ -6215,6 +6215,10 @@
      "close": 147.11
     },
     {
+     "date": "2026-12-21",
+     "close": 148.45
+    },
+    {
      "date": "2026-12-22",
      "close": 148.69
     },
@@ -8286,7 +8290,7 @@
     },
     {
      "date": "2026-12-21",
-     "close": 88.8608
+     "close": 88.73
     },
     {
      "date": "2026-12-22",
