@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:49:05+00:00",
+ "generatedAt": "2027-01-01T15:15:34+00:00",
  "source": "Yahoo Finance chart API (end-of-day closes, unofficial)",
  "items": [
   {
@@ -1045,20 +1045,16 @@
    "code": "SPX",
    "name": "S&P 500 (US)",
    "group": "market",
-   "lastClose": 7289.8301,
+   "lastClose": 7265.6099,
    "lastDate": "2026-12-31",
    "prevClose": 7331.4399,
-   "dayChangePct": -0.57,
-   "oneYearChangePct": 6.49,
-   "oneYearFrom": "2025-12-31",
+   "dayChangePct": -0.9,
+   "oneYearChangePct": 5.94,
+   "oneYearFrom": "2026-01-02",
    "high52w": 7818.9302,
    "low52w": 6343.7202,
    "currency": "USD",
    "history": [
-    {
-     "date": "2025-12-31",
-     "close": 6845.5
-    },
     {
      "date": "2026-01-02",
      "close": 6858.4702
@@ -2061,7 +2057,7 @@
     },
     {
      "date": "2026-12-31",
-     "close": 7289.8301
+     "close": 7265.6099
     }
    ],
    "ok": true
@@ -2071,20 +2067,16 @@
    "code": "AUDUSD",
    "name": "AUD/USD",
    "group": "market",
-   "lastClose": 0.6486,
-   "lastDate": "2026-12-31",
-   "prevClose": 0.6495,
-   "dayChangePct": -0.14,
-   "oneYearChangePct": -3.17,
-   "oneYearFrom": "2025-12-31",
+   "lastClose": 0.6478,
+   "lastDate": "2027-01-01",
+   "prevClose": 0.6471,
+   "dayChangePct": 0.11,
+   "oneYearChangePct": -2.99,
+   "oneYearFrom": "2026-01-02",
    "high52w": 0.7255,
    "low52w": 0.6392,
    "currency": "USD",
    "history": [
-    {
-     "date": "2025-12-31",
-     "close": 0.6698
-    },
     {
      "date": "2026-01-02",
      "close": 0.6678
@@ -3119,7 +3111,11 @@
     },
     {
      "date": "2026-12-31",
-     "close": 0.6486
+     "close": 0.6471
+    },
+    {
+     "date": "2027-01-01",
+     "close": 0.6478
     }
    ],
    "ok": true
